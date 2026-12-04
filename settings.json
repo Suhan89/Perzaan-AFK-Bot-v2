@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 75375,
-    "version": "1.21.1"
+    "ip": "senpaispider09.aternos.me:30955",
+    "port": 30955,
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
